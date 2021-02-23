@@ -1,7 +1,7 @@
 Welcome to the GameGrumpsJointJustice wiki!
 
 # Scripting Language Table of Contents
-### Wiki Pages explaining how to write scripts for this engine
+Wiki Pages explaining how to write scripts for this engine
 
 * Basics
 * Characters
@@ -9,7 +9,7 @@ Welcome to the GameGrumpsJointJustice wiki!
 * Trials
 
 # Scripting Language Quick-Find Index
-## Full list of currently supported commands for easy Ctrl+F findability. Each command links to the wiki page containing more information on command usage.
+Full list of currently supported commands for easy Ctrl+F findability. Each command links to the wiki page containing more information on command usage.
 
 * CHARACTER_INITIALIZE
 * CHARACTER_LOCATION
