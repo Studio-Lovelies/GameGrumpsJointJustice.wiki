@@ -4,7 +4,7 @@ Welcome to the GameGrumpsJointJustice wiki!
 Wiki Pages explaining how to write scripts for this engine
 
 * [Basics](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics)
-* Characters
+* [Characters](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Characters)
 * Dialogue
 * Trials
 
