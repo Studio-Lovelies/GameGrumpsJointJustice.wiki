@@ -3,7 +3,7 @@ Welcome to the GameGrumpsJointJustice wiki!
 # Scripting Language Table of Contents
 Wiki Pages explaining how to write scripts for this engine
 
-* Basics
+* [Basics](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics)
 * Characters
 * Dialogue
 * Trials
