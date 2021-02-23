@@ -113,6 +113,7 @@ CHARACTER_INITIALIZE Arin arin MALE
 Profiles must first be initialized with `PROFILE_INITIALIZE` before being used.
 ```
 EVIDENCE_INITIALIZE [profileName] [profileDisplayName] [age] [description] [pngFileLocation]
+
 // profileName - The name that this evidence will be called in other commands
 // profileDisplayName - The name this profile will be shown with in Court Records
 // age - The age of the character associated with the profile
@@ -137,6 +138,7 @@ COURT_RECORD_ADD PROFILE arin
 Evidence must first be initialized with `EVIDENCE_INITIALIZE` before being used.
 ```
 EVIDENCE_INITIALIZE [evidenceName] [evidenceDisplayName] [description] [pngFileLocation]
+
 // evidenceName - The name that this evidence will be called in other commands
 // evidenceDisplayName - The name this piece of evidence will be shown with in Court Records
 // description - The description that should appear in Court Records
