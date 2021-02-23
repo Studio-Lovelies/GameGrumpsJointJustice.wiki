@@ -12,7 +12,7 @@ Wiki Pages explaining how to write scripts for this engine
 Full list of currently supported commands for easy Ctrl+F findability. Each command links to the wiki page containing more information on command usage.
 
 * [CHARACTER_INITIALIZE](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#characters)
-* CHARACTER_LOCATION
+* [CHARACTER_LOCATION](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Characters#assign-character-to-location)
 * [EVIDENCE_INITIALIZE](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#evidence)
 * [PROFILE_INITIALIZE](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#profiles)
 * [COURT_RECORD_ADD](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#profiles)
@@ -22,9 +22,9 @@ Full list of currently supported commands for easy Ctrl+F findability. Each comm
 * [END_DEFINE](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#game-definitions)
 * [JUMPCUT](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#background)
 * PAN
-* POSE
+* [POSE](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Characters#pick-pose-for-character)
 * [WAIT](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#misc-effects)
-* ANIMATION
+* [ANIMATION](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Characters#play-character-animation)
 * [PLAY_MUSIC](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#music)
 * [STOP_MUSIC](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#music)
 * [FADE_MUSIC](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#music)
