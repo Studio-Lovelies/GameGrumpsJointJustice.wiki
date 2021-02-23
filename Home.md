@@ -11,30 +11,32 @@ Wiki Pages explaining how to write scripts for this engine
 # Scripting Language Quick-Find Index
 Full list of currently supported commands for easy Ctrl+F findability. Each command links to the wiki page containing more information on command usage.
 
-* CHARACTER_INITIALIZE
+* [CHARACTER_INITIALIZE](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#characters)
 * CHARACTER_LOCATION
-* EVIDENCE_INITIALIZE
-* PROFILE_INITIALIZE
-* COURT_RECORD_ADD
-* SET_SCENE_TYPE
-* END_SCENE
-* DEFINE
-* END_DEFINE
-* JUMPCUT
+* [EVIDENCE_INITIALIZE](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#evidence)
+* [PROFILE_INITIALIZE](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#profiles)
+* [COURT_RECORD_ADD](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#profiles)
+* [SET_SCENE_TYPE](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#select-scene-type)
+* [END_SCENE](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#ending-a-scene)
+* [DEFINE](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#game-definitions)
+* [END_DEFINE](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#game-definitions)
+* [JUMPCUT](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#background)
 * PAN
 * POSE
-* WAIT
+* [WAIT](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#misc-effects)
 * ANIMATION
-* PLAY_MUSIC
-* STOP_MUSIC
-* SFX
+* [PLAY_MUSIC](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#music)
+* [STOP_MUSIC](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#music)
+* [FADE_MUSIC](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#music)
+* [SFX](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#sound-effects)
 * ISSUE_PENALTY
-* GAME_OVER
+* [GAME_OVER](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#ending-the-game)
 * SHOUT
 * WIDESHOT
 * GAVEL
-* FADE_TO_BLACK
-* SCREEN_SHAKE
+* [FADE_TO_BLACK](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#background)
+* [FADE_IN](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#background)
+* [SCREEN_SHAKE](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#misc-effects)
 * WITNESS_EVENT
 * CHOICE
 * FAKE_CHOICE
@@ -45,4 +47,4 @@ Full list of currently supported commands for easy Ctrl+F findability. Each comm
 * TYPEWRITER
 * SPEAK_FROM
 * COURT_RECORD_ADD_ANIMATION
-* CLEAR_LOCATION
+* [CLEAR_LOCATION](https://github.com/IsaacLaquerre/GameGrumpsJointJustice/wiki/Scripting-Basics#background)
